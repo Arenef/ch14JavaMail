@@ -18,7 +18,8 @@
 
             <property name="jakarta.persistence.jdbc.user"
           value="postgres.yxmcxizpfwriaszpnbqx"/>
-            <!-- DB_PASSWORD is supplied through the environment by DBUtil. -->
+            <property name="jakarta.persistence.jdbc.password"
+                      value="helloworldandeveryonee"/>
 
             <property name="jakarta.persistence.schema-generation.database.action"
                       value="none"/>
