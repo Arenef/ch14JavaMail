@@ -8,21 +8,16 @@
     <persistence-unit name="emailListPU" transaction-type="RESOURCE_LOCAL">
         <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
         <exclude-unlisted-classes>false</exclude-unlisted-classes>
-
         <properties>
             <property name="jakarta.persistence.jdbc.url"
-                      value="jdbc:postgresql://aws-1-ap-southeast-1.pooler.supabase.com:5432/postgres?sslmode=require"/>
+                      value="jdbc:postgresql://aws-1-eu-west-1.pooler.supabase.com:5432/postgres?sslmode=require"/>
 
             <property name="jakarta.persistence.jdbc.driver"
                       value="org.postgresql.Driver"/>
-
-            <property name="jakarta.persistence.jdbc.user"
-          value="postgres.hwqwgmcffojrvddwrgdq"/>
-            <property name="jakarta.persistence.jdbc.password"
-                      value="helloworldandeveryonee"/>
-
+            <property name="jakarta.persistence.jdbc.user" value="postgres.fashzwrtcocwwupzjzyg"/>
+            <property name="jakarta.persistence.jdbc.password" value="Psql@2026nghia"/>
             <property name="jakarta.persistence.schema-generation.database.action"
-                      value="none"/>
+                      value="create"/>
         </properties>
     </persistence-unit>
 </persistence>
